@@ -1,0 +1,7 @@
+name: ArbreStochastique
+axiom: F
+angle: 20.0
+
+F : F[+F]///F : 33
+F : F[&F]///F : 33
+F : F[^F]///F : 34
